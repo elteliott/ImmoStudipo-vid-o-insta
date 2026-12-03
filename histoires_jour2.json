@@ -1,0 +1,174 @@
+{
+ "code": "GRATUIT",
+ "site": "immostudio.pro",
+ "fin": "1er janvier 2027",
+ "voix": "fr-FR-DeniseNeural",
+ "vitesse": "+8%",
+ "stories": [
+  {
+   "id": "nuit-annonces",
+   "who": "julien",
+   "hook": "23h. Encore des annonces à rédiger ?",
+   "test": "accroche question, scène de nuit (même thème que la vidéo la plus vue)",
+   "beats": [
+    [
+     "panic",
+     "night|hook|clock:23:00|papers:6",
+     "23h. Encore des annonces à rédiger ?"
+    ],
+    [
+     "tired",
+     "night|clock:23:25|papers:8|coffee",
+     "Julien écrit la même phrase pour la sixième fois."
+    ],
+    [
+     "tired",
+     "night|clock:23:50|papers:9",
+     "Sa famille dort depuis longtemps."
+    ],
+    [
+     "think",
+     "day|laptop|qmark",
+     "Heureusement, il y a ImmoStudio."
+    ],
+    [
+     "happy",
+     "day|laptop_on|clock:20:05",
+     "Annonce prête, en cinq tons. Il va dormir."
+    ]
+   ]
+  },
+  {
+   "id": "six-biens",
+   "who": "sophie",
+   "hook": "18h : six biens, zéro annonce.",
+   "test": "accroche affirmation chiffrée",
+   "beats": [
+    [
+     "panic",
+     "day|hook|papers:6|clock:18:00",
+     "18h : six biens, zéro annonce."
+    ],
+    [
+     "tired",
+     "day|papers:8|clock:18:40",
+     "Les propriétaires attendent des nouvelles ce soir."
+    ],
+    [
+     "panic",
+     "night|papers:10|clock:20:30",
+     "Elle recopie encore l'ancienne annonce."
+    ],
+    [
+     "think",
+     "day|laptop|qmark",
+     "Heureusement, il y a ImmoStudio."
+    ],
+    [
+     "proud",
+     "day|laptop_on|clock:18:20",
+     "Six annonces uniques. Avant le dîner."
+    ]
+   ]
+  },
+  {
+   "id": "copier-coller",
+   "who": "julien",
+   "hook": "Même annonce, mêmes mots. Les acheteurs zappent.",
+   "test": "accroche affirmation",
+   "beats": [
+    [
+     "tired",
+     "day|hook|laptop|house",
+     "Même annonce, mêmes mots. Les acheteurs zappent."
+    ],
+    [
+     "tired",
+     "day|papers:4|house",
+     "Julien copie-colle ses vieilles annonces."
+    ],
+    [
+     "panic",
+     "day|papers:6|qmark",
+     "Toutes ses annonces se ressemblent."
+    ],
+    [
+     "think",
+     "day|laptop|qmark",
+     "Heureusement, il y a ImmoStudio."
+    ],
+    [
+     "happy",
+     "day|laptop_on|house",
+     "Prestige, familial, investisseur : cinq tons au choix."
+    ]
+   ]
+  },
+  {
+   "id": "samedi",
+   "who": "sophie",
+   "hook": "Samedi : dix annonces ou trois visites ?",
+   "test": "accroche question à choix",
+   "beats": [
+    [
+     "panic",
+     "day|hook|papers:9|clock:9:00",
+     "Samedi : dix annonces ou trois visites ?"
+    ],
+    [
+     "tired",
+     "day|papers:10|clock:11:00",
+     "Sophie sacrifie ses visites."
+    ],
+    [
+     "tired",
+     "day|papers:10|coffee|clock:13:30",
+     "Le week-end file. Les annonces aussi."
+    ],
+    [
+     "think",
+     "day|laptop|qmark",
+     "Heureusement, il y a ImmoStudio."
+    ],
+    [
+     "proud",
+     "day|laptop_on|sold",
+     "Annonces prêtes. Elle garde ses visites."
+    ]
+   ]
+  },
+  {
+   "id": "titre",
+   "who": "julien",
+   "hook": "Trois vues en deux jours. Le titre ?",
+   "test": "accroche question courte",
+   "beats": [
+    [
+     "tired",
+     "day|hook|house|laptop",
+     "Trois vues en deux jours. Le titre ?"
+    ],
+    [
+     "think",
+     "day|house|qmark",
+     "Même bien. Mêmes photos. Aucun clic."
+    ],
+    [
+     "panic",
+     "day|papers:4|clock:19:30",
+     "Il n'a pas le temps de tester autre chose."
+    ],
+    [
+     "think",
+     "day|laptop|qmark",
+     "Heureusement, il y a ImmoStudio."
+    ],
+    [
+     "proud",
+     "day|laptop_on|house",
+     "Trois titres à tester. Le meilleur fait la différence."
+    ]
+   ]
+  }
+ ]
+}
