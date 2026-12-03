@@ -1,0 +1,34 @@
+name: Fabriquer les vidéos
+# À placer dans le dépôt sous .github/workflows/fabriquer-videos.yml
+# Chaque fois qu'un fichier histoires_xxx.json est ajouté au dépôt, GitHub fabrique les vidéos (voix off comprise)
+# et les enregistre dans videos/histoires_xxx/ . Il faut aussi, dans le dépôt : generateur_histoires.py.
+on:
+  push:
+    paths: ["histoires_*.json"]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  videos:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install pillow imageio-ffmpeg edge-tts
+      - run: sudo apt-get update && sudo apt-get install -y espeak-ng fonts-dejavu-core
+      - name: Fabriquer les vidéos qui n'existent pas encore
+        run: |
+          for f in histoires_*.json; do
+            n=$(basename "$f" .json)
+            if [ ! -d "videos/$n" ]; then python generateur_histoires.py "$f" "videos/$n"; fi
+          done
+          rm -rf videos/*/_voix
+      - name: Enregistrer les vidéos dans le dépôt
+        run: |
+          git config user.name "ImmoStudio vidéos"
+          git config user.email "videos@users.noreply.github.com"
+          git add videos
+          git commit -m "Vidéos fabriquées" || exit 0
+          git push
