@@ -1,0 +1,174 @@
+{
+ "code": "GRATUIT",
+ "site": "immostudio.pro",
+ "fin": "1er janvier 2027",
+ "voix": "fr-FR-DeniseNeural",
+ "vitesse": "+8%",
+ "stories": [
+  {
+   "id": "dimanche-mandats",
+   "who": "julien",
+   "hook": "Dimanche 21h : quatre mandats à rédiger.",
+   "test": "affirmation avec heure et chiffre (type de la meilleure vidéo, 02_six-biens)",
+   "beats": [
+    [
+     "panic",
+     "night|hook|clock:21:00|papers:4",
+     "Dimanche 21h : quatre mandats à rédiger."
+    ],
+    [
+     "tired",
+     "night|clock:22:15|papers:7|coffee",
+     "Julien relit chaque clause. Deux fois."
+    ],
+    [
+     "tired",
+     "night|clock:23:40|papers:9",
+     "Minuit. Il n'en a fini qu'un."
+    ],
+    [
+     "think",
+     "day|laptop|qmark",
+     "Heureusement, il y a ImmoStudio."
+    ],
+    [
+     "happy",
+     "day|laptop_on|clock:21:20",
+     "Quatre mandats prêts à relire. Avant le film."
+    ]
+   ]
+  },
+  {
+   "id": "prix-17h",
+   "who": "sophie",
+   "hook": "17h : le vendeur veut son prix.",
+   "test": "affirmation avec heure et chiffre (type de la meilleure vidéo, 02_six-biens)",
+   "beats": [
+    [
+     "panic",
+     "day|hook|house|clock:17:00",
+     "17h : le vendeur veut son prix."
+    ],
+    [
+     "tired",
+     "day|house|papers:3|clock:17:30",
+     "Sophie n'a que son intuition."
+    ],
+    [
+     "panic",
+     "day|house|calc|qmark",
+     "Ses comparables ? Introuvables."
+    ],
+    [
+     "think",
+     "day|laptop|qmark",
+     "Heureusement, il y a ImmoStudio."
+    ],
+    [
+     "proud",
+     "day|sold|laptop_on",
+     "Un prix appuyé sur les ventes réelles."
+    ]
+   ]
+  },
+  {
+   "id": "lundi-sans-nouvelles",
+   "who": "julien",
+   "hook": "Lundi 9h : douze vendeurs sans nouvelles.",
+   "test": "affirmation avec heure et chiffre (type de la meilleure vidéo, 02_six-biens)",
+   "beats": [
+    [
+     "tired",
+     "day|hook|papers:6|clock:9:00",
+     "Lundi 9h : douze vendeurs sans nouvelles."
+    ],
+    [
+     "panic",
+     "day|phone|papers:8|clock:9:20",
+     "Julien n'a envoyé aucun compte rendu."
+    ],
+    [
+     "panic",
+     "day|phone|qmark",
+     "Le téléphone sonne déjà."
+    ],
+    [
+     "think",
+     "day|laptop|qmark",
+     "Heureusement, il y a ImmoStudio."
+    ],
+    [
+     "happy",
+     "day|laptop_on|phone",
+     "Un compte rendu clair pour chaque vendeur."
+    ]
+   ]
+  },
+  {
+   "id": "visite-demain",
+   "who": "sophie",
+   "hook": "19h : visite demain, rien préparé.",
+   "test": "affirmation avec heure et chiffre (type de la meilleure vidéo, 02_six-biens)",
+   "beats": [
+    [
+     "panic",
+     "day|hook|house|clock:19:00",
+     "19h : visite demain, rien préparé."
+    ],
+    [
+     "tired",
+     "night|house|papers:3|coffee|clock:20:30",
+     "Quelles questions poser ? Quels points montrer ?"
+    ],
+    [
+     "tired",
+     "night|papers:5|clock:22:00",
+     "Elle improvise encore."
+    ],
+    [
+     "think",
+     "day|laptop|qmark",
+     "Heureusement, il y a ImmoStudio."
+    ],
+    [
+     "proud",
+     "day|laptop_on|house",
+     "Checklist prête. Elle arrive sereine."
+    ]
+   ]
+  },
+  {
+   "id": "rendement-20h",
+   "who": "julien",
+   "hook": "20h : l'investisseur veut le rendement.",
+   "test": "affirmation avec heure et chiffre (type de la meilleure vidéo, 02_six-biens)",
+   "beats": [
+    [
+     "panic",
+     "day|hook|calc|clock:20:00",
+     "20h : l'investisseur veut le rendement."
+    ],
+    [
+     "tired",
+     "day|calc|papers:4|clock:20:40",
+     "Frais de notaire, charges, travaux…"
+    ],
+    [
+     "tired",
+     "night|calc|papers:6|clock:22:10",
+     "Julien refait ses calculs. Encore."
+    ],
+    [
+     "think",
+     "day|laptop|qmark",
+     "Heureusement, il y a ImmoStudio."
+    ],
+    [
+     "proud",
+     "day|laptop_on|house",
+     "Rendement brut et net, et une fiche PDF à votre nom."
+    ]
+   ]
+  }
+ ]
+}
